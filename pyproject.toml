@@ -42,7 +42,7 @@ dev = [
   "pytest-cov>=5.0.0",
   "pytest-django>=4.14.0",
   "ruff>=0.17.6",
-  "tox>=4.67.16",
+  "tox>=4.67.19",
   "tox-uv",
 ]
 
