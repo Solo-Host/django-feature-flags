@@ -71,6 +71,7 @@ uv run mypy feature_flags
 # Security checks only
 uv run bandit -q -r feature_flags -x feature_flags/migrations
 uv run pip-audit
+uv run tox -e pip-audit  # also audits the uv.lock dependency set
 ```
 
 **Note:** Tests require `DJANGO_SETTINGS_MODULE=tests.settings` (configured in
